@@ -1,0 +1,60 @@
+{
+  "random_seed": 20260912,
+  "outer_folds": 5,
+  "repeats": 50,
+  "inner_folds": 5,
+  "label_seed": 20260915,
+  "valid_permutations": 999,
+  "importance_seed": 20260916,
+  "feature_shuffles": 20,
+  "top_per_modality": 12,
+  "estimator_controls": {
+    "logistic_max_iter": 5000,
+    "logistic_tol": 0.0001,
+    "svm_cache_size_mb": 512
+  },
+  "models": {
+    "M0": {
+      "solver": "liblinear",
+      "C": [
+        0.001,
+        0.01,
+        0.1,
+        1,
+        10
+      ]
+    },
+    "M1": {
+      "solver": "liblinear",
+      "C": [
+        0.001,
+        0.01,
+        0.1,
+        1,
+        10
+      ]
+    },
+    "M2": {
+      "solver": "liblinear",
+      "C": [
+        0.001,
+        0.01,
+        0.1,
+        1,
+        10
+      ]
+    },
+    "M3": {
+      "C": [
+        0.1,
+        1,
+        10
+      ],
+      "gamma": [
+        "scale",
+        0.001,
+        0.01
+      ]
+    }
+  }
+}
