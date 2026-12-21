@@ -4,7 +4,9 @@ Analysis code for *Evaluating resting-state fMRI classification performance for 
 
 This repository compares four classifiers using nested cross-validation, adjusts regional imaging features for age, sex and head motion within training folds, and evaluates the models with a joint permutation test and exploratory regional rankings.
 
-**Data and scope.** The analysis starts from a table of regional features. This repository contains no participant records, images, saved partitions, fitted models, historical outputs or atlas files. You can run the demonstration without access to study data. Agreement with the original study results has not been tested.
+**Code availability.** The author has made the core analysis code publicly available in [release v1.0.0](https://github.com/zkun1717-sys/bd-rsfmri-confound-control/releases/tag/v1.0.0).
+
+**Data availability.** The study dataset cannot be shared publicly. The analysis starts from a table of regional features. This repository contains no participant records, images, saved partitions, fitted models, historical outputs or atlas files. You can run the demonstration without access to study data. Agreement with the original study results has not been tested.
 
 ## Run a synthetic example
 
@@ -92,4 +94,4 @@ The model transformers, estimator factory, seed derivation, metric calculations,
 
 The main analysis lock recorded Python 3.7.3, scikit-learn 1.0.2, NumPy 1.21.6 and pandas 1.3.5. The formal permutation and ROI execution records independently reported those versions. The main lock alone does not establish every classification task's runtime. Historical SciPy and image-library versions remain unverified. A synthetic test environment used Python 3.7.3, scikit-learn 1.0.2, NumPy 1.21.6, pandas 1.3.5 and SciPy 1.7.3. Optional extraction checks used nibabel 3.2.2 and Nilearn 0.9.2. These observations are not installation pins.
 
-Image conversion, preprocessing, clinical screening, manual QC decisions, demographic testing for Table 1 and manuscript artwork are outside this package. No third-party software or atlas is bundled. Distribution rights and license selection remain subject to author and institutional approval.
+Image conversion, preprocessing, clinical screening, manual QC decisions, demographic testing for Table 1 and manuscript artwork are outside this package. No third-party software or atlas is bundled.
